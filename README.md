@@ -31,6 +31,7 @@ python ob2.py
 ```
 
 The script reads `demo4.jpg`, runs YOLO detection, and displays the annotated image in an OpenCV window. The window closes after the configured wait period.
+Also demo images is here demo1.jpg, demo2.jpg and etc
 
 ## Webcam detection
 
